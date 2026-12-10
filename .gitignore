@@ -127,3 +127,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Sorties generees (non versionnees)
+Model_Check/
+*.pkl
+*.html
+.DS_Store
